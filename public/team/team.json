@@ -1,0 +1,68 @@
+{
+  "2027": {
+    "executive": [
+      {
+        "name": "Mimansh N. Pokharel",
+        "position": "President",
+        "photo": "/people/mimansh-pokharel.webp",
+        "linkedin": "https://www.linkedin.com/in/mimansh-neupane/",
+        "mail": "mimansh_np@proton.me",
+        "message": "Welcome to Kathmandu University Computer Club. For decades, KUCC has been more than just a student club—it has been a community where curiosity turns into craft, ideas turn into projects, and classmates turn into lifelong collaborators.\n\nThis year, our focus is on empowering every student in DoCSE to learn by building, share openly through KUOSC, and grow together across workshops, hackathons, and real-world engineering initiatives. Whether you are writing your first line of code or shipping complex systems, there is a place for you here. Let's build something meaningful together."
+      },
+      { "name": "Abhyudaya Pokhrel", "position": "Vice President", "photo": "/people/abhyudaya-pokhrel.webp", "linkedin": "https://www.linkedin.com/in/abhyudaya-pokhrel/", "mail": "abhyudayapokhrel23@gmail.com" },
+      { "name": "Bishist Bikram Pant", "position": "General Secretary", "photo": "/people/Bishist_B_Pant.webp", "linkedin": "https://www.linkedin.com/in/bishist-pant-336087286", "mail": "bishist.b.pant@gmail.com" },
+      { "name": "Srastha Tulachan", "position": "Treasurer", "photo": "/people/srastha-tulachan.webp", "linkedin": "https://www.linkedin.com/in/srashta-tulachan-1a7347291/", "mail": "tulachansrashta@gmail.com" },
+      { "name": "Abhinab Basnet", "position": "Club Secretary", "photo": "/people/abhinav-basnet.webp", "linkedin": "https://www.linkedin.com/in/abhinabbasnet/", "mail": "abhinab4724@student.ku.edu.np" },
+      { "name": "Aarnav Manandhar", "position": "Executive Member", "photo": "/people/aarnav-manandhar.webp", "linkedin": "https://www.linkedin.com/in/aarnav-manandhar-401687447/", "mail": "aarnavmanandhar207@gmail.com" },
+      { "name": "Anupam Parajuli", "position": "Executive Member", "photo": "/people/anupam-parajuli.webp", "linkedin": "", "mail": "anupamparajuli123@gmail.com" },
+      { "name": "Jasmine Shrestha", "position": "Executive Member", "photo": "/people/jasmine-shrestha.webp", "linkedin": "https://www.linkedin.com/in/xthajasmine/", "mail": "xthajasmine64@gmail.com" },
+      { "name": "Kritam Khatiwada", "position": "Executive Member", "photo": "/people/kritam-khatiwada.webp", "linkedin": "https://www.linkedin.com/in/kritam-khatiwada-63377a360/", "mail": "thekritamkhatiwada@gmail.com" },
+      { "name": "Nafisha Nepal", "position": "Executive Member", "photo": "/people/nafisha-nepal.webp", "linkedin": "https://www.linkedin.com/in/nafisha-nepal-b3798130a/", "mail": "nafishanepal@gmail.com" },
+      { "name": "Prativa Dhami", "position": "Executive Member", "photo": "/people/prativa-dhami.webp", "linkedin": "https://www.linkedin.com/in/prativa-dhami-230a35313/", "mail": "prativa.dhami.005@gmail.com" },
+      { "name": "Rhigsam Gautam", "position": "Executive Member", "photo": "/people/rhigsam-gautam.webp", "linkedin": "https://www.linkedin.com/in/rhigsam-gautam-3b4533432/", "mail": "grhigsam@gmail.com" },
+      { "name": "Roshan Ghimire", "position": "Executive Member", "photo": "/people/roshan-ghimire.webp", "linkedin": "https://www.linkedin.com/in/roshan-ghimire-83b149398/", "mail": "rooshanghimire@gmail.com" },
+      { "name": "Sanskar Shrestha", "position": "Executive Member", "photo": "/people/sanskar-shrestha.webp", "linkedin": "https://www.linkedin.com/in/sanskar-shresthaml/", "mail": "sanskar6125@student.ku.edu.np" }
+    ],
+    "advisory": [
+      { "name": "Asst. Prof. Pankaj Raj Dawadi, PhD", "position": "Acting Head of Department, DoCSE", "photo": "/people/Pankaj_Raj_Dawadi.webp", "linkedin": "https://www.linkedin.com/in/pankaj-dawadi-83467b7a/", "mail": "pdawadi@ku.edu.np" },
+      { "name": "Rabina Shrestha", "position": "Lecturer, DoCSE", "photo": "/people/rabina-shrestha.webp", "linkedin": "https://www.linkedin.com/in/rabina-s/", "mail": "rabina.shrestha@ku.edu.np" }
+    ]
+  },
+  "2026": {
+    "executive": [
+      { "name": "Sakshi K.C.", "position": "President", "photo": "/people/sakshi-kc.webp", "linkedin": "https://www.linkedin.com/in/sakshi-kc-732162280/", "mail": "kcsakshi92@gmail.com" },
+      { "name": "Kiran Dahal", "position": "Vice-President", "photo": "/people/kiran-dahal.webp", "linkedin": "https://www.linkedin.com/in/kiran-dahal-b0a4371a9/", "mail": "dahalkiran926@gmail.com" },
+      { "name": "Saksham Gyawali", "position": "General Secretary", "photo": "/people/saksham-gyawali.webp", "linkedin": "https://www.linkedin.com/in/saksham-gyawali-0a3aa2228/", "mail": "saksamgyawali12@gmail.com" },
+      { "name": "Innima Karki", "position": "Treasurer", "photo": "/people/innima-karki.webp", "linkedin": "https://www.linkedin.com/in/innima-karki-77a8b2292/", "mail": "innimakarki07@gmail.com" },
+      { "name": "Lawan Poudyal", "position": "Club Secretary", "photo": "/people/Lawan_Poudyal.webp", "linkedin": "https://www.linkedin.com/in/lawan-poudyal", "mail": "poudyallawan@gmail.com" },
+      { "name": "Shriharsh Sharma Acharya", "position": "KUOSC Coordinator", "photo": "/people/shriharsh-sharma.webp", "linkedin": "https://www.linkedin.com/in/shriharsh-acharya-ab8642257/", "mail": "happy.irhs@gmail.com" },
+      { "name": "Mimansh Pokharel", "position": "Executive Member", "photo": "/people/mimansh-pokharel.webp", "linkedin": "https://www.linkedin.com/in/mimansh-neupane/", "mail": "neu.mimansh@gmail.com" },
+      { "name": "Abhyudaya Pokhrel", "position": "Executive Member", "photo": "/people/abhyudaya-pokhrel.webp", "linkedin": "https://www.linkedin.com/in/abhyudaya-pokhrel/", "mail": "abhyudayapokhrel23@gmail.com" },
+      { "name": "Dalton Khatri", "position": "Executive Member", "photo": "/people/dalton-khatri.webp", "linkedin": "https://www.linkedin.com/in/dalton-khatri-856259342/", "mail": "khatridalton1235@gmail.com" },
+      { "name": "Niraj Kumar Ram", "position": "Executive Member", "photo": "/people/niraj-ram.webp", "linkedin": "https://www.linkedin.com/in/nirajram/", "mail": "nirajkumarram194@gmail.com" },
+      { "name": "Sahaj Wagle", "position": "Executive Member", "photo": "/people/sahaj-wagle.webp", "linkedin": "https://www.linkedin.com/in/sahaj-wagle-4a5285385/", "mail": "sahajwagle567@gmail.com" }
+    ],
+    "advisory": [
+      { "name": "Asst. Prof. Pankaj Raj Dawadi, PhD", "position": "Acting Head of Department, DoCSE", "photo": "/people/Pankaj_Raj_Dawadi.webp", "linkedin": "https://www.linkedin.com/in/pankaj-dawadi-83467b7a/", "mail": "pdawadi@ku.edu.np" },
+      { "name": "Sanjog Sigdel", "position": "Lecturer, DoCSE", "photo": "/people/Sanjog_Sigdel1.webp", "linkedin": "https://www.linkedin.com/in/sigdelsanjog", "mail": "sanjog.sigdel@ku.edu.np" }
+    ]
+  },
+  "2025": {
+    "executive": [
+      { "name": "Abhiyan Dhakal", "position": "President", "photo": "/people/Abhiyan_Dhakal.webp", "linkedin": "https://www.linkedin.com/in/abhiyan-dhakal/", "mail": "itsabhiyandhakal@gmail.com" },
+      { "name": "Saroj Sigdel", "position": "Vice President", "photo": "/people/Saroj_Sigdel.webp", "linkedin": "https://www.linkedin.com/in/saroj-sigdel-52565a303/", "mail": "sarojsigdel883@gmail.com" },
+      { "name": "Mukul Aryal", "position": "General Secretary", "photo": "/people/Mukul_Aryal.webp", "linkedin": "https://www.linkedin.com/in/aryalmukul", "mail": "mukul.development@gmail.com" },
+      { "name": "Suyog Ghimire", "position": "Treasurer", "photo": "/people/Suyog_Ghimire.webp", "linkedin": "https://www.linkedin.com/in/suyog-ghimire-5646621a0", "mail": "ghimiresuyog9@gmail.com" },
+      { "name": "Sakshi KC", "position": "Club Secretary", "photo": "/people/Sakshi_KC.webp", "linkedin": "https://www.linkedin.com/in/sakshi-kc-732162280", "mail": "kcsakshi92@gmail.com" },
+      { "name": "Ashwini Subedi", "position": "KUOSC Coordinator", "photo": "/people/Ashwini_Subedi.webp", "linkedin": "https://www.linkedin.com/in/notashwinii", "mail": "ashwinii.subedi@gmail.com" },
+      { "name": "Aakriti Pandey", "position": "Executive Member", "photo": "/people/Aakriti_Pandey.webp", "linkedin": "https://www.linkedin.com/in/pandeyaakriti", "mail": "aakriti.pandeyyy@gmail.com" },
+      { "name": "Aatmiyata Pokhrel", "position": "Executive Member", "photo": "/people/Aatmiyata_Pokhrel.webp", "linkedin": "https://www.linkedin.com/in/aatmiyata-pokhrel-891256368", "mail": "aatmiyatap@gmail.com" },
+      { "name": "Abhinav Bhatt", "position": "Executive Member", "photo": "/people/Abhinav_Bhatt.webp", "linkedin": "https://www.linkedin.com/in/abhinav-bhatt-9a9349318", "mail": "abhi.navbhatt.ab1@gmail.com" },
+      { "name": "Bishist Bikram Pant", "position": "Executive Member", "photo": "/people/Bishist_B_Pant.webp", "linkedin": "https://www.linkedin.com/in/bishist-pant-336087286", "mail": "bishist.b.pant@gmail.com" },
+      { "name": "Kiran Dahal", "position": "Executive Member", "photo": "/people/Kiran_Dahal.webp", "linkedin": "https://www.linkedin.com/in/kiran-dahal-b0a4371a9", "mail": "dahalkiran926@gmail.com" },
+      { "name": "Lawan Poudyal", "position": "Executive Member", "photo": "/people/Lawan_Poudyal.webp", "linkedin": "https://www.linkedin.com/in/lawan-poudyal", "mail": "poudyallawan@gmail.com" },
+      { "name": "Nischal Subedi", "position": "Executive Member", "photo": "/people/Nischal_Subedi.webp", "linkedin": "https://www.linkedin.com/in/nischal0x01", "mail": "nischal1337@gmail.com" }
+    ],
+    "advisory": []
+  }
+}

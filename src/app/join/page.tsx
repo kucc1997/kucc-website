@@ -1,7 +1,7 @@
-import JoinForm from './components/JoinForm'
+import { redirect } from 'next/navigation'
 
 export const metadata = { title: 'Join KUCC | KUCC' }
 
 export default function JoinPage() {
-  return <JoinForm />
+  redirect('https://forms.gle/Y5vHobrCDVx2fPMaA')
 }

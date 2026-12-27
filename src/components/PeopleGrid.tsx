@@ -56,32 +56,15 @@ function getPhotos(): string[] {
     // no people folder: fine
   }
 
-  // 2) every image path found anywhere in the team json files
-  const teamDir = path.join(PUBLIC_DIR, 'team')
-  let years: string[] = []
+  // 2) every image path found anywhere in public/team/team.json
+  const teamFile = path.join(PUBLIC_DIR, 'team', 'team.json')
   try {
-    years = fs.readdirSync(teamDir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)
+    const data = JSON.parse(fs.readFileSync(teamFile, 'utf8'))
+    const found: string[] = []
+    collectImages(data, found)
+    found.forEach(add)
   } catch {
-    // no team folder: fine
-  }
-
-  for (const year of years) {
-    let files: string[] = []
-    try {
-      files = fs.readdirSync(path.join(teamDir, year)).filter((f) => f.toLowerCase().endsWith('.json'))
-    } catch {
-      continue
-    }
-    for (const file of files) {
-      try {
-        const data = JSON.parse(fs.readFileSync(path.join(teamDir, year, file), 'utf8'))
-        const found: string[] = []
-        collectImages(data, found)
-        found.forEach(add)
-      } catch {
-        // invalid json: skip it
-      }
-    }
+    // missing or invalid json: skip it
   }
 
   return [...seen.values()].sort()
@@ -90,7 +73,7 @@ function getPhotos(): string[] {
 export default function PeopleGrid({ logo = '/kucc-logo.svg' }: { logo?: string }) {
   return (
     <PeopleGridClient photos={getPhotos()}>
-      <Image src={logo} alt="" width={200} height={200} unoptimized className="h-auto w-[calc(var(--tile)*1.4)]" />
+      <Image src={logo} alt="KUCC" width={200} height={200} priority unoptimized className="h-auto w-[calc(var(--tile)*1.4)]" />
     </PeopleGridClient>
   )
 }

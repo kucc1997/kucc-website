@@ -1,5 +1,3 @@
-import KUOSC from './kuosc'
-// import Activities from './activities-ku'
 import PresidentSection from './president-section'
 import KuccDescription from './kucc-description'
 import Communities from './Communities'

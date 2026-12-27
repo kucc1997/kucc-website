@@ -53,18 +53,19 @@ const exists = (p: string) =>
     () => false
   )
 
-// public/team/<year>/team.json: newest year first, so 2027 is picked up automatically
+// public/team/team.json: newest year first, so 2027 is picked up automatically
 async function getLatestTeam() {
-  const years = (await fs.readdir(TEAM_DIR, { withFileTypes: true }))
-    .filter((d) => d.isDirectory() && /^\d{4}$/.test(d.name))
-    .map((d) => d.name)
+  const file = path.join(TEAM_DIR, 'team.json')
+  if (!(await exists(file))) return null
+
+  const allYears = JSON.parse(await fs.readFile(file, 'utf-8')) as Record<string, unknown>
+  const years = Object.keys(allYears)
+    .filter((y) => /^\d{4}$/.test(y))
     .sort((a, b) => Number(b) - Number(a))
 
-  for (const year of years) {
-    const file = path.join(TEAM_DIR, year, 'team.json')
-    if (await exists(file)) return { year, data: JSON.parse(await fs.readFile(file, 'utf-8')) }
-  }
-  return null
+  if (years.length === 0) return null
+  const year = years[0]
+  return { year, data: allYears[year] }
 }
 
 // Absolute / URL paths are used as-is. Relative ones are checked against

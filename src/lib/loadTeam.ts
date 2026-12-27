@@ -40,22 +40,22 @@ function resolve(year: string, board: Group, people: Raw[]): Member[] {
 
 export function loadTeam(): Record<Group, Record<string, Member[]>> {
   const out: Record<Group, Record<string, Member[]>> = { executive: {}, advisory: {} }
-  if (!fs.existsSync(ROOT)) return out
+  const singleFile = path.join(ROOT, 'team.json')
+  if (!fs.existsSync(singleFile)) return out
 
-  const years = fs
-    .readdirSync(ROOT, { withFileTypes: true })
-    .filter((d) => d.isDirectory() && fs.existsSync(path.join(ROOT, d.name, 'team.json')))
-    .map((d) => d.name)
-    .sort((a, b) => b.localeCompare(a)) // newest first
+  let allYears: Record<string, YearFile>
+  try {
+    allYears = JSON.parse(fs.readFileSync(singleFile, 'utf8')) as Record<string, YearFile>
+  } catch {
+    console.warn('public/team/team.json is not valid JSON, skipped')
+    return out
+  }
+
+  const years = Object.keys(allYears).sort((a, b) => b.localeCompare(a)) // newest first
 
   for (const year of years) {
-    let file: YearFile
-    try {
-      file = JSON.parse(fs.readFileSync(path.join(ROOT, year, 'team.json'), 'utf8')) as YearFile
-    } catch {
-      console.warn(`team.json in ${year} is not valid JSON, skipped`)
-      continue
-    }
+    const file = allYears[year]
+    if (!file) continue
     for (const board of ['executive', 'advisory'] as Group[]) {
       const people = file[board] ?? []
       if (people.length) out[board][year] = resolve(year, board, people)

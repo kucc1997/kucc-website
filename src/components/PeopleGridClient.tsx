@@ -79,9 +79,10 @@ export default function PeopleGridClient({
                     src={src}
                     alt=""
                     fill
-                    sizes="240px"
-                    quality={50}
+                    sizes="200px"
+                    quality={40}
                     loading="lazy"
+                    decoding="async"
                     className="object-cover object-top grayscale transition duration-200 hover:grayscale-0"
                   />
                 </div>
