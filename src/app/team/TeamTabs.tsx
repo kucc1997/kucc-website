@@ -83,8 +83,8 @@ export default function TeamTabs({ data }: { data: Record<Group, Record<string, 
     <section className="bg-page">
       {/* tabs */}
       <div className="border-line bg-page sticky top-[var(--nav-h)] z-20 border-b">
-        <div className="wrap flex items-center justify-between gap-4">
-          <div role="tablist" className="flex overflow-x-auto [scrollbar-width:none]">
+        <div className="wrap flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+          <div role="tablist" className="flex min-w-0 flex-wrap items-center gap-x-5 gap-y-0">
             {groups.map((g) => {
               const on = group === g.id
               return (
@@ -97,7 +97,7 @@ export default function TeamTabs({ data }: { data: Record<Group, Record<string, 
                     setGroup(g.id)
                     history.replaceState(null, '', `#${g.hash}`)
                   }}
-                  className={`fs-text -mb-px whitespace-nowrap border-b-2 py-3 pr-6 ${
+                  className={`fs-small sm:fs-text -mb-px whitespace-nowrap border-b-2 py-2.5 sm:py-3 ${
                     on ? 'border-brand text-brand' : 'text-muted-c hover-brand border-transparent'
                   }`}
                 >
@@ -110,7 +110,7 @@ export default function TeamTabs({ data }: { data: Record<Group, Record<string, 
             <button
               type="button"
               onClick={() => setAll(!allMin)}
-              className="border-line text-muted-c hover:border-brand shrink-0 border px-3 py-1 text-sm hover:text-[color:var(--color-primary)]"
+              className="border-line text-muted-c hover:border-brand mb-2 shrink-0 whitespace-nowrap border px-2.5 py-1 text-xs hover:text-[color:var(--color-primary)] sm:mb-0 sm:px-3 sm:text-sm"
             >
               {allMin ? 'Maximise all' : 'Minimise all'}
             </button>
@@ -171,7 +171,7 @@ export default function TeamTabs({ data }: { data: Record<Group, Record<string, 
                     <ul className="grid gap-3 p-3 md:grid-cols-2 xl:grid-cols-3">
                       {mount &&
                         members.map((m, i) => (
-                          <li key={m.mail + m.position}>
+                          <li key={m.mail + m.position} className="min-w-0">
                             <MemberCard m={m} priority={!isMin && y === years[0] && i < 3} />
                           </li>
                         ))}

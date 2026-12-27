@@ -23,7 +23,7 @@ export function MemberCard({ m, priority = false }: { m: Member; priority?: bool
   }, [])
 
   return (
-    <article className="border-line bg-page text-body flex h-24 overflow-hidden border sm:h-28">
+    <article className="border-line bg-page text-body flex h-24 w-full min-w-0 overflow-hidden border sm:h-28">
       {/* photo: fixed square, same size on every card */}
       <div className="border-line relative aspect-square h-full shrink-0 overflow-hidden border-r">
         <div
@@ -45,11 +45,11 @@ export function MemberCard({ m, priority = false }: { m: Member; priority?: bool
       </div>
 
       {/* details */}
-      <div className="flex min-w-0 flex-1 flex-col justify-center p-3 sm:p-4">
-        <p className="text-brand truncate text-[11px] font-semibold uppercase tracking-[0.14em]">
+      <div className="flex min-w-0 flex-1 flex-col justify-center p-2.5 sm:p-4">
+        <p className="text-brand line-clamp-2 text-[10px] font-semibold uppercase tracking-[0.1em] sm:text-[11px] sm:tracking-[0.14em]">
           {m.position}
         </p>
-        <h3 className="mt-1 line-clamp-2 text-lg font-semibold leading-tight">{m.name}</h3>
+        <h3 className="mt-1 line-clamp-2 text-base font-semibold leading-tight sm:text-lg">{m.name}</h3>
       </div>
 
       {/* actions: stacked, hugging the right edge */}

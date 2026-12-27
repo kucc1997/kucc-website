@@ -120,31 +120,31 @@ export default async function PresidentSection() {
       <div className="wrap">
         <h2 className="text-brand mb-10 text-3xl font-semibold sm:text-4xl">Message from our President</h2>
 
-        <article className="border-frame bg-page grid overflow-hidden border lg:grid-cols-[22rem_1fr] xl:grid-cols-[26rem_1fr]">
-          {/* Portrait: hugs the left, always at least 4:5 tall, face kept in frame.
-              No `priority`: this section is far below the fold, so it must not
-              be preloaded ahead of the content at the top of the page. */}
-          <div className="border-line relative aspect-[4/5] w-full border-b lg:aspect-auto lg:min-h-[30rem] lg:border-b-0 lg:border-r">
-            {president.image && (
-              <Image
-                src={president.image}
-                alt={`${president.name}, KUCC President`}
-                fill
-                sizes="(min-width: 1280px) 26rem, (min-width: 1024px) 22rem, 100vw"
-                className="object-cover object-top"
-              />
-            )}
+        <article className="border-frame bg-page flex flex-col overflow-hidden border sm:flex-row sm:items-stretch">
+          {/* Compact portrait: fixed width on mobile and desktop so the photo stays sharp and balanced */}
+          <div className="border-line flex shrink-0 justify-center border-b p-5 sm:border-b-0 sm:border-r sm:p-6">
+            <div className="relative aspect-[4/5] w-44 overflow-hidden sm:w-52 lg:w-60">
+              {president.image && (
+                <Image
+                  src={president.image}
+                  alt={`${president.name}, KUCC President`}
+                  fill
+                  sizes="(min-width: 1024px) 15rem, (min-width: 640px) 13rem, 11rem"
+                  className="object-cover object-top"
+                />
+              )}
+            </div>
           </div>
 
-          <div className="flex flex-col gap-6 p-[calc(var(--space)*3)] lg:p-[calc(var(--space)*4)]">
-            <Quote size={40} className="text-brand shrink-0" aria-hidden />
+          <div className="flex flex-1 flex-col gap-5 p-6 lg:p-8">
+            <Quote size={32} className="text-brand shrink-0" aria-hidden />
 
             {useLead && (
-              <p className="text-brand max-w-3xl text-2xl font-semibold leading-snug sm:text-3xl">{lead}</p>
+              <p className="text-brand max-w-2xl text-xl font-semibold leading-snug sm:text-2xl">{lead}</p>
             )}
 
             {body.length > 0 && (
-              <div className="stack max-w-3xl">
+              <div className="stack max-w-2xl">
                 {body.map((t, i) => (
                   <p key={i} className="fs-text text-muted-c leading-relaxed">
                     {t}
@@ -153,8 +153,8 @@ export default async function PresidentSection() {
               </div>
             )}
 
-            <footer className="border-line mt-auto flex flex-col gap-0.5 border-t pt-5">
-              <p className="text-brand text-2xl font-semibold">{president.name}</p>
+            <footer className="border-line mt-auto flex flex-col gap-0.5 border-t pt-4">
+              <p className="text-brand text-xl font-semibold sm:text-2xl">{president.name}</p>
               <p className="fs-small text-muted-c">{president.role}</p>
             </footer>
           </div>
