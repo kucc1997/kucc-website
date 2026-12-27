@@ -374,10 +374,11 @@ export function PreviewHost({ links }: { links: PreviewLink[] }) {
       {items.map((it, i) => {
         const active = it.key === activeKey
 
-        // preloaded = reached by the preload loop (and allowed to preload)
+        // Only preload lightweight image previews; PDFs and iframes mount on hover
+        // to avoid downloading tens of megabytes on every page visit.
         const preloaded =
           i < count &&
-          (PRELOAD_EXTERNAL_PAGES || it.kind !== 'page' || isSameOrigin(it.link.href))
+          (it.kind === 'image' || (PRELOAD_EXTERNAL_PAGES && it.kind === 'page' && isSameOrigin(it.link.href)))
 
         // mount if preloaded, or if the user hovers it (hover-only items mount on hover)
         if (!preloaded && !active) return null
