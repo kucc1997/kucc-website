@@ -5,7 +5,7 @@ const nextConfig = {
   reactStrictMode: true,
   images: {
     formats: ['image/avif', 'image/webp'],
-    minimumCacheTTL: 60 * 60 * 24 * 30, // 30 days
+    minimumCacheTTL: 60, // allow replaced logos/photos to refresh promptly
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     imageSizes: [64, 96, 128, 160, 200, 240, 384],
   },
@@ -15,7 +15,7 @@ const nextConfig = {
   async headers() {
     return [
       {
-        source: '/(fonts|people|logos|assets)/:path*',
+        source: '/fonts/:path*',
         headers: [
           {
             key: 'Cache-Control',
@@ -24,11 +24,20 @@ const nextConfig = {
         ],
       },
       {
+        source: '/(people|logos|assets)/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=3600, stale-while-revalidate=86400',
+          },
+        ],
+      },
+      {
         source: '/(kucc-logo\\.svg|kucc-logo\\.png|kuosc\\.png|favicon\\.ico)',
         headers: [
           {
             key: 'Cache-Control',
-            value: 'public, max-age=31536000, immutable',
+            value: 'public, max-age=3600, stale-while-revalidate=86400',
           },
         ],
       },
